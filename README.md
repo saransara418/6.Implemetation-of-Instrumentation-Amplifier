@@ -20,8 +20,7 @@ The output of Instumentation amplifier is given by
             Vo = RF/R1[1+ 2R’/R][V2-V1]
  
 
-  
-**PROCEDURE:**
+  **PROCEDURE:**
 
 1.	Select the entire resistor with the same value. Let R be the gain varying resistor with different values of resistance for simplicity let R be a constant value.
 2.	Connect the circuit as shown in the circuit diagram.
